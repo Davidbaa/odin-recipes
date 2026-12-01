@@ -1,0 +1,1 @@
+This project is the culmination of the first part of the TOP course. Here, I aim to implement the various tools I have studied so far—ranging from version control using Git and GitHub to formatting a webpage with HTML.
